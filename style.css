@@ -1,0 +1,129 @@
+/* Definição da fonte Inter para todo o corpo do documento */
+body {
+    font-family: 'Inter', sans-serif;
+    /* Novo Fundo e Cor do Texto para modo escuro */
+    background-color: #121212; 
+    color: #E5E5E5; 
+}
+
+/* Estilos de Cores Gerais do Bootstrap em Modo Escuro */
+
+/* Override para elementos que usam bg-body-tertiary (se houver) */
+.bg-body-tertiary {
+    --bs-bg-opacity: 1;
+    background-color: #1E293B !important; /* Azul escuro/Cinza para elementos leves */
+}
+
+/* Para o footer, que provavelmente usa bg-dark no seu HTML */
+.bg-dark {
+    background-color: #0A192F !important; /* Deep Navy Blue para Navbar e Footer */
+}
+
+/* Estilo para a Navbar: 
+- Barra de Navegação: "barra-navegacao" 
+- Logo/Nome da Rádio: "logo-radio" 
+*/
+.barra-navegacao {
+    background-color: #0A192F; /* Deep Navy Blue */
+}
+
+.logo-radio {
+    color: #00BFFF; /* Azul Vibrante para destaque */
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+ /* Cor de Fundo da Navbar */
+.minha-navbar-custom {
+    background-color: #001f3f !important; /* Seu azul escuro para o fundo */
+}
+
+/* Cor do Botão */
+.btn-meu-botao-custom {
+    /* Cor do texto e da borda quando não está com o mouse em cima (hover) */
+    color: #ffffff;
+    border-color: #001f3f;
+}
+
+.btn-meu-botao-custom:hover {
+    /* Cor de fundo e da borda quando o mouse está em cima (hover) */
+    background-color: #001f3f;
+    border-color: #001f3f;
+    color: rgb(2, 154, 255); /* Muda a cor do texto para branco no hover */
+}
+
+.lista-menu .nav-link {
+    color: #E5E5E5; /* Texto claro (quase branco) */
+    font-weight: 600;
+}
+
+.lista-menu .nav-link:hover, 
+.lista-menu .nav-link.active {
+    color: #00BFFF; /* Azul Vibrante no hover e ativo */
+}
+
+.secao-hero {
+    background-color: #1E293B; 
+    color: #E5E5E5;
+    border-radius: 0.5rem;
+}
+
+.card-programa, .card {
+    background-color: #1E293B; 
+    color: #E5E5E5; 
+    border: 1px solid #0A192F; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-programa:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.player-flutuante {
+
+    z-index: 1030; 
+}
+
+.audio-player {
+    min-width: 250px;
+}
+
+.rodape-radio p, .rodape-radio a {
+    color: #E5E5E5;
+}
+
+.rodape-radio a {
+    color: #00BFFF; 
+    text-decoration: none;
+}
+
+.rodape-radio a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.nav-pills .nav-link {
+    color: #00BFFF;
+    background-color: transparent;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #00BFFF;
+    color: #121212; 
+    font-weight: 700;
+}
+
+.list-group-item {
+    background-color: #121212; 
+    color: #E5E5E5;
+    border-color: #1E293B; 
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+    color: #E5E5E5;
+}
+
+.text-muted {
+    color: #7d8b9e !important;
+}

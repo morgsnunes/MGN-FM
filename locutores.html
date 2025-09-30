@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locutores e Programas | MGN - FM</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="imagens/favicon-32x32.png" type="image/x-icon">
+    <meta name="description" content="Conheça os locutores e a equipe por trás dos programas da Rádio MGN - FM.">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg barra-navegacao sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand logo-radio" href="index.html">MGN - FM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto lista-menu">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="programacao.html">Programação</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="locutores.html">Locutores/Programas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="podcasts.html">Podcasts</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Notícias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contato.html">Contato</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Mais</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="sobre.html">Sobre</a></li>
+                            <li><a class="dropdown-item" href="politica-privacidade.html">Política de Privacidade</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <main class="container my-5">
+        <h1 class="mb-4">Nossos Locutores e Programas</h1>
+        
+        <div class="row">
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="card card-programa">
+                    <img src="imagens/locutor.jpe" class="card-img-top" alt="Foto do Locutor João">
+                    <div class="card-body text-center">
+                        <h3 class="card-title">João da Silva</h3>
+                        <p class="text-muted">Apresentador do "Manhã MGN"</p>
+                        <p class="card-text">João é a energia da rádio, com mais de 10 anos no ar, trazendo as melhores playlists e notícias.</p>
+                        <div class="mt-3">
+                            <a href="#" class="btn btn-sm btn-outline-secondary me-2"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="card card-programa">
+                    <img src="imagens/locutora de radio.jpg" class="card-img-top" alt="Foto da Locutora Maria">
+                    <div class="card-body text-center">
+                        <h3 class="card-title">Maria Oliveira</h3>
+                        <p class="text-muted">Apresentadora do "Tarde Livre"</p>
+                        <p class="card-text">Com sua voz suave, Maria comanda as tardes com entrevistas e o melhor da música brasileira.</p>
+                        <div class="mt-3">
+                            <a href="#" class="btn btn-sm btn-outline-secondary me-2"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="btn btn-sm btn-outline-secondary"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+    </main>
+
+    <div class="player-flutuante fixed-bottom bg-dark text-white p-2">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between">
+                <span class="me-3">Ao Vivo:</span>
+                <audio class="w-75 audio-player" controls preload="none" aria-label="Player de áudio ao vivo da MGN - FM">
+                    <source src="Áudios/Alquimia da mente - o que nikolas tesla pode ensinar.mp3" type="audio/mpeg">
+                    Seu navegador não suporta o elemento de áudio. <a href="Áudios/Alquimia da mente - o que nikolas tesla pode ensinar.mp3" target="_blank">Ouça aqui</a>.
+                </audio>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="rodape-radio bg-dark text-white mt-5 pt-4 pb-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>MGN - FM</h5>
+                    <p>Sua Rádio, Seu Conteúdo. Levando o melhor da música e informação até você.</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Links Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="programacao.html" class="text-white text-decoration-none">Programação</a></li>
+                        <li><a href="noticias.html" class="text-white text-decoration-none">Notícias</a></li>
+                        <li><a href="contato.html" class="text-white text-decoration-none">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Informações</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="sobre.html" class="text-white text-decoration-none">Sobre Nós</a></li>
+                        <li><a href="politica-privacidade.html" class="text-white text-decoration-none">Política de Privacidade</a></li>
+                        <li><a href="#" class="text-white text-decoration-none"><i class="bi bi-twitter me-1"></i> Twitter</a></li>
+                        <li><a href="#" class="text-white text-decoration-none"><i class="bi bi-instagram me-1"></i> Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center pt-3 border-top border-secondary">
+                <small>&copy; 2025 MGN - FM. Todos os direitos reservados.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+</body>
+</html>
